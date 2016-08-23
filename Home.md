@@ -24,4 +24,4 @@
 
 # React
 
-install react https://gitlab.ida.liu.se/anhng254/TDDD272016_project/wikis/setuprm
+- [install react](installr)
